@@ -12,11 +12,9 @@ TODO
 --------------------------------------------------------------------------------
 
 Monet
-
 	- Hook up night mode
 
 Basics
-
 	- Hook up messaging
 	- Hook up moderator
 	- Hook up profiles
@@ -24,9 +22,6 @@ Basics
 Performance
 
 	- Switch videos to their own view type
-	- Constantly redrawing when top bar shown
-	- Work on scroll performance
-	- Switch all slide views to 
 	- Unify SubView and ProfileView
 	
 New toolbar
