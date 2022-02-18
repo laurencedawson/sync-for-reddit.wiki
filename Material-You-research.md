@@ -12,4 +12,6 @@
 
 - [Color theming](https://github.com/material-components/material-components-android/blob/master/docs/theming/Color.md) (better mapping of color role / attribute to the exact color ID)
 
-- 
+- [Color system](https://m3.material.io/styles/color/the-color-system/key-colors-tones)
+
+- [Material Java lib](https://github.com/material-foundation/material-color-utilities)
