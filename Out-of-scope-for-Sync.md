@@ -1,12 +1,12 @@
-# Out of scope
+## Out of scope
 
 - Swiping between posts from the comments
 - Support for devices without Google Play
 
-# Blocked
+## Blocked
 
 - Reddit Chat (not available to third party developers)
 
-# Against policies etc
+## Against policies etc
  
 - A quicker way to toggle NSFW filter
