@@ -6,6 +6,7 @@
 ## Blocked
 
 - Reddit Chat (not available to third party developers)
+- Giving awards (not available to third party developers)
 
 ## Against policies etc
  
