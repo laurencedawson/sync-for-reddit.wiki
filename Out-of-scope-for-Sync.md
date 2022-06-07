@@ -1,12 +1,12 @@
-# Features that are out of scope for Sync:
+# Out of scope
 
 - Swiping between posts from the comments
 - Support for devices without Google Play
 
-# Blocked features:
+# Blocked
 
 - Reddit Chat (not available to third party developers)
 
-# Won't add due to policies etc:
+# Against policies etc
  
 - A quicker way to toggle NSFW filter
