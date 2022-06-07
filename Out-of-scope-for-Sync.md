@@ -1,5 +1,12 @@
-Features that I don't plan to add or support.
+Features that are out of scope for Sync:
 
 - Swiping between posts from the comments
 - Support for devices without Google Play
-- A quicker way to toggle NSFW filter (never going to happen)
+
+Blocked features:
+
+- Reddit Chat (not available to third party developers)
+
+Won't add due to policies etc:
+
+- A quicker way to toggle NSFW filter
